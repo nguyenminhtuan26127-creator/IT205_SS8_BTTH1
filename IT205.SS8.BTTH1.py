@@ -12,9 +12,8 @@ tieu_de = ""
 mo_ta = ""
 hashtags_str = ""  # Lưu hashtag dưới dạng chuỗi, cách nhau bởi dấu phẩy
  
-# ============================================================
 # VÒNG LẶP CHÍNH - HIỂN THỊ MENU VÀ XỬ LÝ LỰA CHỌN
-# ============================================================
+
 while True:
     print("\n" + "=" * 50)
     print("   HỆ THỐNG KIỂM DUYỆT NỘI DUNG VIDEO TIKTOK")
@@ -40,9 +39,7 @@ while True:
         print("⚠️  Lựa chọn không hợp lệ! Vui lòng nhập số từ 1 đến 5.")
         continue
  
-    # ============================================================
     # CHỨC NĂNG 1: NHẬP DỮ LIỆU VÀ XEM BÁO CÁO THỐNG KÊ
-    # ============================================================
     if lua_chon == 1:
         print("\n--- NHẬP DỮ LIỆU VIDEO ---")
  
@@ -116,9 +113,7 @@ while True:
         print(f"  Mô tả chữ hoa                  : {mo_ta_hoa}")
         print("=" * 50)
  
-    # ============================================================
     # CHỨC NĂNG 2: CHUẨN HÓA TÊN TÀI KHOẢN TIKTOK
-    # ============================================================
     elif lua_chon == 2:
         print("\n--- CHUẨN HÓA TÊN TÀI KHOẢN TIKTOK ---")
  
@@ -133,9 +128,7 @@ while True:
         print(f"  Tên tài khoản ban đầu  : {ten_tai_khoan}")
         print(f"  Tên tài khoản chuẩn hóa: {ten_chuan_hoa}")
  
-    # ============================================================
     # CHỨC NĂNG 3: KIỂM TRA HASHTAG HỢP LỆ
-    # ============================================================
     elif lua_chon == 3:
         print("\n--- KIỂM TRA HASHTAG HỢP LỆ ---")
  
@@ -193,10 +186,8 @@ while True:
         else:
             print(f"❌ Hashtag không hợp lệ!")
             print(f"   Lý do: {ly_do_loi}")
- 
-    # ============================================================
+
     # CHỨC NĂNG 4: TÌM KIẾM VÀ THAY THẾ TỪ KHÓA TRONG MÔ TẢ
-    # ============================================================
     elif lua_chon == 4:
         print("\n--- TÌM KIẾM VÀ THAY THẾ TỪ KHÓA ---")
  
@@ -225,9 +216,7 @@ while True:
             print(f"✅ Tìm thấy '{tu_can_tim}' xuất hiện {so_lan_xuat_hien} lần.")
             print(f"   Mô tả sau khi thay thế: {mo_ta}")
  
-    # ============================================================
     # CHỨC NĂNG 5: THOÁT CHƯƠNG TRÌNH
-    # ============================================================
     elif lua_chon == 5:
         print("\n👋 Thoát chương trình. Tạm biệt!")
         break
